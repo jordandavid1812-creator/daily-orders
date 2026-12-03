@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Orders</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Daily Orders</h1>
+      <p id="countdown">Loading...</p>
+    </header>
+
+    <main>
+      <section>
+        <h2 id="day-title">Today</h2>
+        <p id="mode">Normal day. Protect 11:00-14:30.</p>
+        <ol id="schedule">
+          <li>07:00 Wake up</li>
+          <li>07:05 Daily Text</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Report a test, exam or event</h2>
+        <form id="event-form">
+          <label for="what">What is it?</label>
+          <input id="what" type="text" required />
+
+          <label for="date">Date</label>
+          <input id="date" type="date" required />
+
+          <label for="time">Time</label>
+          <input id="time" type="time" />
+
+          <label for="type">Type</label>
+          <select id="type">
+            <option value="test">Test / quiz</option>
+            <option value="exam">Exam</option>
+            <option value="event">Important event</option>
+          </select>
+
+          <button type="submit">Add to plan</button>
+        </form>
+
+        <h3>Upcoming</h3>
+        <ul id="events"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
