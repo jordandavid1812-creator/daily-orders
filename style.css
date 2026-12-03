@@ -72,9 +72,10 @@ section {
   border-left: 5px solid transparent;
 }
 
-#schedule li.peak {
-  background: var(--pale);
-  border-left: 5px solid var(--blue);
+#schedule li {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  border-left: 5px solid transparent;
 }
 
 .time {
